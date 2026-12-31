@@ -1,0 +1,9 @@
+filename,jumlah_asli,otsu_sebelum,otsu_sesudah,global_sesudah,adaptive_sesudah,selisih_otsu,waktu_ms
+koin_01_rupiah.jpg,8,8,8,8,8,0,4.85
+koin_02_euro.jpg,8,10,8,8,10,0,7.59
+koin_03_us.jpg,6,6,6,6,6,0,4.43
+koin_04_jepang.jpg,5,24,9,6,9,4,6.24
+koin_05_singapura.jpg,12,12,12,12,12,0,3.95
+koin_06_plastik.jpg,9,11,9,1,12,0,6.72
+koin_07_kain.jpg,11,45,4,1,5,-7,5.00
+koin_08_dempet.jpg,6,1,1,1,1,-5,4.90

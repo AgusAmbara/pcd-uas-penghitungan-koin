@@ -1,0 +1,7 @@
+metode,morfologi,tepat_citra,total_citra,total_asli,total_terdeteksi,mae,akurasi_persen,rata_ms
+global,Sebelum,2,8,65,62,3.38,58.46,4.07
+global,Sesudah,4,8,65,43,3.00,63.08,5.71
+otsu,Sebelum,3,8,65,117,7.75,4.62,4.27
+otsu,Sesudah,5,8,65,57,2.00,75.38,5.46
+adaptive,Sebelum,0,8,65,952,110.88,0.00,7.21
+adaptive,Sesudah,3,8,65,63,2.50,69.23,7.45
